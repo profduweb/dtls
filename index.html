@@ -38,7 +38,7 @@
     .listen-link { padding:15px; border:1px solid var(--line); border-radius:12px; background:rgba(255,255,255,.04); font-weight:650; text-align:center; text-decoration:none; transition:transform 160ms ease,border-color 160ms ease,background 160ms ease; }
     .listen-link:hover { transform:translateY(-2px); border-color:var(--pink); background:rgba(238,0,88,.1); }
     footer { padding:28px 0 42px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; text-align:center; }
-    .socials { display:flex; flex-wrap:wrap; justify-content:center; gap:18px; margin-bottom:24px; }
+    .socials { display:flex; flex-wrap:wrap; justify-content:center; gap:18px; }
     .socials a { display:inline-flex; align-items:center; gap:7px; text-decoration:none; }
     .socials a:hover { color:var(--pink); }
     .social-dot { width:8px; height:8px; border-radius:50%; background:var(--pink); }
@@ -62,15 +62,9 @@
       <h1>Dans tous les sens</h1>
       <p class="tagline">Suivre ma curiosité, passer d'un sujet à l'autre et prendre le temps de comprendre.</p>
       <div class="actions">
-        <button class="action action-listen" id="open-modal" type="button">⌁&nbsp; Écouter le podcast</button>
-        <a class="action action-about" href="#apropos">♡&nbsp; Découvrir le podcast</a>
+        <button class="action action-listen" id="open-modal" type="button"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 18v3M9 21h6M12 3a3 3 0 0 0-3 3v4a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M6 7a6 6 0 0 0 0 6M18 7a6 6 0 0 1 0 6M3 5a9 9 0 0 0 0 10M21 5a9 9 0 0 1 0 10"/></svg>Écouter le podcast</button>
       </div>
     </header>
-    <section id="apropos">
-      <h2>À propos</h2>
-      <p class="about">Avant <strong>Dans tous les sens</strong>, il y avait <strong>L'Éclectique Show</strong>. L'idée n'a finalement jamais vraiment changé : suivre ma curiosité, passer d'un sujet à l'autre et parler de tout ce qui m'intéresse, m'interpelle ou me donne envie de creuser.<br><br>Technologie, culture, société, médias, création, Internet, productivité, tendances, objets, idées, expériences personnelles et probablement quelques sujets impossibles à ranger dans une catégorie.<br><br><strong>Dans tous les sens</strong>, c'est le retour de l'esprit de L'Éclectique Show, mais sans essayer de lui mettre des barrières.</p>
-      <div class="topics" aria-label="Sujets du podcast"><span class="topic">Technologie</span><span class="topic">Culture</span><span class="topic">Société</span><span class="topic">Internet</span><span class="topic">Création</span><span class="topic">Productivité</span><span class="topic">Médias</span><span class="topic">Curiosité</span></div>
-    </section>
   </main>
   <div class="modal" id="listen-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
     <div class="modal-card">
@@ -92,7 +86,6 @@
       <a href="https://mastodon.social/@profduweb"><span class="social-dot"></span>Mastodon</a>
       <a href="https://www.youtube.com/@appetco/posts"><span class="social-dot"></span>YouTube</a>
     </div>
-    © 2026 Dans tous les sens. Présenté par <a href="https://profduweb.com/qui-suis-je/">Mat alias profduweb</a>.
   </footer>
   <script>
     const openModal = document.getElementById('open-modal');
