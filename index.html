@@ -3,236 +3,106 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dans tous les sens - Le podcast de Mat</title>
-  <meta name="description" content="Dans tous les sens, un podcast pour suivre la curiosité de Mat, passer d'un sujet à l'autre, comprendre, apprendre et partager.">
-  <meta name="theme-color" content="#0b0b0d">
-
+  <title>Dans tous les sens — Le podcast de Mat</title>
+  <meta name="description" content="Dans tous les sens, le podcast de Mat alias profduweb.">
+  <meta name="theme-color" content="#f4ede5">
   <meta property="og:title" content="Dans tous les sens">
   <meta property="og:description" content="Un podcast pour partager, comprendre et apprendre.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_CA">
-
+  <meta property="og:image" content="assets/cover.png">
   <style>
-    :root {
-      --bg: #0b0b0d;
-      --card: #141418;
-      --text: #f7f7f8;
-      --muted: #a9a9b2;
-      --accent: #ff0064;
-      --border: rgba(255, 255, 255, 0.10);
-      --max: 820px;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a {
-      color: inherit;
-    }
-
-    main {
-      width: min(calc(100% - 40px), var(--max));
-      margin: 0 auto;
-    }
-
-    .hero {
-      min-height: 78vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding: 80px 0 56px;
-    }
-
-    .eyebrow {
-      margin: 0 0 16px;
-      color: var(--accent);
-      font-size: 0.82rem;
-      font-weight: 750;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      max-width: 760px;
-      margin: 0;
-      font-size: clamp(3rem, 10vw, 6.5rem);
-      line-height: 0.94;
-      letter-spacing: -0.065em;
-    }
-
-    .tagline {
-      max-width: 620px;
-      margin: 28px 0 0;
-      color: var(--muted);
-      font-size: clamp(1.15rem, 2.5vw, 1.45rem);
-      line-height: 1.5;
-    }
-
-    .hero-listen {
-      margin-top: 34px;
-    }
-
-    .listen-title {
-      margin: 0 0 14px;
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--text);
-    }
-
-    section {
-      padding: 58px 0;
-      border-top: 1px solid var(--border);
-    }
-
-    h2 {
-      margin: 0 0 20px;
-      font-size: clamp(1.8rem, 5vw, 2.7rem);
-      line-height: 1.1;
-      letter-spacing: -0.035em;
-    }
-
-    .about {
-      max-width: 720px;
-      margin: 0;
-      color: var(--muted);
-      font-size: 1.08rem;
-    }
-
-    .about strong {
-      color: var(--text);
-    }
-
-    .topics {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 28px;
-    }
-
-    .topic {
-      padding: 8px 13px;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      color: var(--muted);
-      font-size: 0.93rem;
-    }
-
-    .listen-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      gap: 10px;
-    }
-
-    .listen-link {
-      padding: 16px;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      background: var(--card);
-      text-align: center;
-      text-decoration: none;
-      font-weight: 650;
-      transition: transform 160ms ease, border-color 160ms ease;
-    }
-
-    .listen-link:hover {
-      transform: translateY(-2px);
-      border-color: rgba(255, 255, 255, 0.26);
-    }
-
-    footer {
-      width: min(calc(100% - 40px), var(--max));
-      margin: 0 auto;
-      padding: 32px 0 46px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    @media (max-width: 560px) {
-      main,
-      footer {
-        width: min(calc(100% - 28px), var(--max));
-      }
-
-      .hero {
-        min-height: 72vh;
-        padding-top: 60px;
-      }
-
-    }
+    :root { --bg:#080707; --ink:#f7f1ec; --muted:#b5aaa8; --pink:#ee0058; --pink-bright:#ff2874; --line:rgba(255,255,255,.16); --max:750px; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { min-height:100vh; margin:0; background:radial-gradient(ellipse at 50% -20%,#3c051d 0,var(--bg) 48%); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.5; -webkit-font-smoothing:antialiased; }
+    a { color:inherit; }
+    main, footer { width:min(calc(100% - 40px),var(--max)); margin:0 auto; }
+    .hero { display:flex; min-height:100vh; flex-direction:column; align-items:center; justify-content:center; padding:64px 0 44px; text-align:center; }
+    .cover { display:block; width:min(58vw,270px); aspect-ratio:1; border-radius:26%; object-fit:cover; box-shadow:0 18px 36px rgba(238,0,88,.27); }
+    h1 { max-width:560px; margin:30px 0 0; font-size:clamp(2.4rem,8vw,4.6rem); line-height:.96; letter-spacing:-.07em; }
+    .tagline { max-width:520px; margin:18px 0 0; color:var(--muted); font-size:clamp(1.05rem,2.5vw,1.22rem); }
+    .actions { display:grid; width:min(100%,360px); gap:12px; margin-top:30px; }
+    .action { display:flex; min-height:55px; align-items:center; justify-content:center; gap:9px; border-radius:999px; font-size:1.05rem; font-weight:700; text-decoration:none; box-shadow:0 10px 20px rgba(0,0,0,.3); transition:transform 160ms ease,box-shadow 160ms ease; }
+    .action:hover { transform:translateY(-2px); box-shadow:0 13px 26px rgba(238,0,88,.3); }
+    .action-listen { background:var(--pink); color:#fff; }
+    .action-about { border:1px solid var(--pink); background:transparent; color:var(--pink-bright); }
+    button.action { width:100%; border:0; cursor:pointer; font-family:inherit; }
+    section { padding:68px 0; border-top:1px solid var(--line); }
+    h2 { margin:0 0 18px; font-size:clamp(2rem,5vw,2.8rem); line-height:1; letter-spacing:-.06em; }
+    .about { max-width:720px; margin:0; color:var(--muted); font-size:1.05rem; }
+    .about strong { color:var(--ink); }
+    .topics { display:flex; flex-wrap:wrap; gap:8px; margin-top:28px; }
+    .topic { padding:7px 12px; border:1px solid var(--line); border-radius:999px; color:var(--muted); font-size:.93rem; }
+    .listen-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:8px; }
+    .listen-link { padding:15px; border:1px solid var(--line); border-radius:12px; background:rgba(255,255,255,.04); font-weight:650; text-align:center; text-decoration:none; transition:transform 160ms ease,border-color 160ms ease,background 160ms ease; }
+    .listen-link:hover { transform:translateY(-2px); border-color:var(--pink); background:rgba(238,0,88,.1); }
+    footer { padding:28px 0 42px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; text-align:center; }
+    .socials { display:flex; flex-wrap:wrap; justify-content:center; gap:18px; margin-bottom:24px; }
+    .socials a { display:inline-flex; align-items:center; gap:7px; text-decoration:none; }
+    .socials a:hover { color:var(--pink); }
+    .social-dot { width:8px; height:8px; border-radius:50%; background:var(--pink); }
+    .modal[hidden] { display:none; }
+    .modal { position:fixed; z-index:10; inset:0; display:grid; place-items:center; padding:24px; background:rgba(0,0,0,.68); backdrop-filter:blur(8px); }
+    .modal-card { position:relative; width:min(100%,500px); padding:40px; border:1px solid rgba(255,255,255,.16); border-radius:24px; background:#161314; box-shadow:0 25px 70px rgba(0,0,0,.55); }
+    .modal-card h2 { margin-bottom:26px; font-size:2rem; }
+    .modal-close { position:absolute; top:19px; right:19px; display:grid; width:38px; height:38px; place-items:center; border:0; border-radius:50%; background:rgba(255,255,255,.08); color:var(--ink); font-size:1.7rem; cursor:pointer; }
+    .modal-close:hover { background:var(--pink); }
+    .modal-links { display:grid; gap:9px; }
+    .modal-links a { display:flex; min-height:55px; align-items:center; gap:15px; padding:0 17px; border-radius:10px; background:rgba(255,255,255,.06); color:var(--ink); font-weight:650; text-decoration:none; }
+    .modal-links a:hover { background:var(--pink); }
+    .platform-icon { width:23px; height:23px; flex:0 0 23px; fill:none; stroke:currentColor; stroke-linecap:round; stroke-linejoin:round; stroke-width:2.4; }
+    @media (max-width:560px) { main,footer { width:min(calc(100% - 28px),var(--max)); } .hero { min-height:92vh; padding-top:48px; } .modal-card { padding:32px 20px 20px; } }
   </style>
 </head>
-
 <body>
   <main>
     <header class="hero">
-      <p class="eyebrow">Le podcast de Mat alias profduweb</p>
+      <img class="cover" src="assets/cover.png" alt="Pochette du podcast Dans tous les sens">
       <h1>Dans tous les sens</h1>
-      <p class="tagline">
-        Suivre ma curiosité, passer d'un sujet à l'autre et prendre le temps de comprendre.
-        Un podcast pour partager, comprendre et apprendre.
-      </p>
-
-      <div class="hero-listen">
-        <p class="listen-title">Écouter sur...</p>
-        <div class="listen-grid">
-          <a class="listen-link" href="https://podcasts.apple.com/ca/podcast/dans-tous-les-sens/id968363398?l=fr-CA">Apple Podcasts</a>
-          <a class="listen-link" href="https://open.spotify.com/show/2Tvx0ndlFiURbfByKJkaxn">Spotify</a>
-          <a class="listen-link" href="https://pocketcasts.com/podcast/dans-tous-les-sens/96dae6a0-9a02-0132-f23f-5f4c86fd3263">Pocket Casts</a>
-          <a class="listen-link" href="https://overcast.fm/itunes968363398/dans-tous-les-sens">Overcast</a>
-          <a class="listen-link" href="https://anchor.fm/s/305b7180/podcast/rss">Flux RSS</a>
-        </div>
+      <p class="tagline">Suivre ma curiosité, passer d'un sujet à l'autre et prendre le temps de comprendre.</p>
+      <div class="actions">
+        <button class="action action-listen" id="open-modal" type="button">⌁&nbsp; Écouter le podcast</button>
+        <a class="action action-about" href="#apropos">♡&nbsp; Découvrir le podcast</a>
       </div>
-
     </header>
-
     <section id="apropos">
       <h2>À propos</h2>
-
-      <p class="about">
-        Avant <strong>Dans tous les sens</strong>, il y avait <strong>L'Éclectique Show</strong>.
-        L'idée n'a finalement jamais vraiment changé : suivre ma curiosité, passer d'un sujet à
-        l'autre et parler de tout ce qui m'intéresse, m'interpelle ou me donne envie de creuser.
-        <br><br>
-        Technologie, culture, société, médias, création, Internet, productivité, tendances,
-        objets, idées, expériences personnelles et probablement quelques sujets impossibles
-        à ranger dans une catégorie.
-        <br><br>
-        <strong>Dans tous les sens</strong>, c'est le retour de l'esprit de L'Éclectique Show,
-        mais sans essayer de lui mettre des barrières.
-      </p>
-
-      <div class="topics" aria-label="Sujets du podcast">
-        <span class="topic">Technologie</span>
-        <span class="topic">Culture</span>
-        <span class="topic">Société</span>
-        <span class="topic">Internet</span>
-        <span class="topic">Création</span>
-        <span class="topic">Productivité</span>
-        <span class="topic">Médias</span>
-        <span class="topic">Curiosité</span>
-      </div>
+      <p class="about">Avant <strong>Dans tous les sens</strong>, il y avait <strong>L'Éclectique Show</strong>. L'idée n'a finalement jamais vraiment changé : suivre ma curiosité, passer d'un sujet à l'autre et parler de tout ce qui m'intéresse, m'interpelle ou me donne envie de creuser.<br><br>Technologie, culture, société, médias, création, Internet, productivité, tendances, objets, idées, expériences personnelles et probablement quelques sujets impossibles à ranger dans une catégorie.<br><br><strong>Dans tous les sens</strong>, c'est le retour de l'esprit de L'Éclectique Show, mais sans essayer de lui mettre des barrières.</p>
+      <div class="topics" aria-label="Sujets du podcast"><span class="topic">Technologie</span><span class="topic">Culture</span><span class="topic">Société</span><span class="topic">Internet</span><span class="topic">Création</span><span class="topic">Productivité</span><span class="topic">Médias</span><span class="topic">Curiosité</span></div>
     </section>
-
   </main>
-
+  <div class="modal" id="listen-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <button class="modal-close" id="close-modal" type="button" aria-label="Fermer la fenêtre">×</button>
+      <h2 id="modal-title">Écouter sur...</h2>
+      <div class="modal-links">
+        <a href="https://podcasts.apple.com/ca/podcast/dans-tous-les-sens/id968363398?l=fr-CA"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 18v3M9 21h6M12 3a3 3 0 0 0-3 3v4a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M6 7a6 6 0 0 0 0 6M18 7a6 6 0 0 1 0 6M3 5a9 9 0 0 0 0 10M21 5a9 9 0 0 1 0 10"/></svg>Apple Podcasts</a>
+        <a href="https://open.spotify.com/show/2Tvx0ndlFiURbfByKJkaxn"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg>Spotify</a>
+        <a href="https://pocketcasts.com/podcast/dans-tous-les-sens/96dae6a0-9a02-0132-f23f-5f4c86fd3263"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Pocket Casts</a>
+        <a href="https://overcast.fm/itunes968363398/dans-tous-les-sens"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M7 7a7 7 0 0 0 0 10M17 7a7 7 0 0 1 0 10M4 4a11 11 0 0 0 0 16M20 4a11 11 0 0 1 0 16"/></svg>Overcast</a>
+        <a href="https://anchor.fm/s/305b7180/podcast/rss"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>Flux RSS</a>
+      </div>
+    </div>
+  </div>
   <footer>
+    <div class="socials" aria-label="Réseaux sociaux de profduweb">
+      <a href="https://instagram.com/profduweb"><span class="social-dot"></span>Instagram</a>
+      <a href="https://bsky.app/profile/profduweb.com"><span class="social-dot"></span>Bluesky</a>
+      <a href="https://mastodon.social/@profduweb"><span class="social-dot"></span>Mastodon</a>
+      <a href="https://www.youtube.com/@appetco/posts"><span class="social-dot"></span>YouTube</a>
+    </div>
     © 2026 Dans tous les sens. Présenté par <a href="https://profduweb.com/qui-suis-je/">Mat alias profduweb</a>.
   </footer>
+  <script>
+    const openModal = document.getElementById('open-modal');
+    const modal = document.getElementById('listen-modal');
+    const closeModal = document.getElementById('close-modal');
+    const close = () => { modal.hidden = true; openModal.focus(); };
+    openModal.addEventListener('click', () => { modal.hidden = false; closeModal.focus(); });
+    closeModal.addEventListener('click', close);
+    modal.addEventListener('click', (event) => { if (event.target === modal) close(); });
+    document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && !modal.hidden) close(); });
+  </script>
 </body>
 </html>
