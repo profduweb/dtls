@@ -18,7 +18,7 @@
     body { min-height:100vh; margin:0; background:radial-gradient(ellipse at 50% -20%,#3c051d 0,var(--bg) 48%); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.5; -webkit-font-smoothing:antialiased; }
     a { color:inherit; }
     main, footer { width:min(calc(100% - 40px),var(--max)); margin:0 auto; }
-    .hero { display:flex; min-height:100vh; flex-direction:column; align-items:center; justify-content:center; padding:64px 0 44px; text-align:center; }
+    .hero { display:flex; flex-direction:column; align-items:center; justify-content:center; padding:42px 0 22px; text-align:center; }
     .cover { display:block; width:min(58vw,270px); aspect-ratio:1; border-radius:26%; object-fit:cover; box-shadow:0 18px 36px rgba(238,0,88,.27); }
     h1 { max-width:560px; margin:30px 0 0; font-size:clamp(2.4rem,8vw,4.6rem); line-height:.96; letter-spacing:-.07em; }
     .tagline { max-width:520px; margin:18px 0 0; color:var(--muted); font-size:clamp(1.05rem,2.5vw,1.22rem); }
@@ -37,7 +37,7 @@
     .listen-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:8px; }
     .listen-link { padding:15px; border:1px solid var(--line); border-radius:12px; background:rgba(255,255,255,.04); font-weight:650; text-align:center; text-decoration:none; transition:transform 160ms ease,border-color 160ms ease,background 160ms ease; }
     .listen-link:hover { transform:translateY(-2px); border-color:var(--pink); background:rgba(238,0,88,.1); }
-    footer { padding:28px 0 42px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; text-align:center; }
+    footer { padding:0 0 32px; color:var(--muted); font-size:.9rem; text-align:center; }
     .socials { display:flex; flex-wrap:wrap; justify-content:center; gap:18px; }
     .socials a { display:inline-flex; align-items:center; gap:7px; text-decoration:none; }
     .socials a:hover { color:var(--pink); }
@@ -52,7 +52,7 @@
     .modal-links a { display:flex; min-height:55px; align-items:center; gap:15px; padding:0 17px; border-radius:10px; background:rgba(255,255,255,.06); color:var(--ink); font-weight:650; text-decoration:none; }
     .modal-links a:hover { background:var(--pink); }
     .platform-icon { width:23px; height:23px; flex:0 0 23px; fill:none; stroke:currentColor; stroke-linecap:round; stroke-linejoin:round; stroke-width:2.4; }
-    @media (max-width:560px) { main,footer { width:min(calc(100% - 28px),var(--max)); } .hero { min-height:92vh; padding-top:48px; } .modal-card { padding:32px 20px 20px; } }
+    @media (max-width:560px) { main,footer { width:min(calc(100% - 28px),var(--max)); } .hero { padding-top:32px; } .modal-card { padding:32px 20px 20px; } }
   </style>
 </head>
 <body>
