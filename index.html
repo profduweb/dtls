@@ -15,11 +15,11 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <style>
-    :root { --bg:#080707; --ink:#f7f1ec; --muted:#b5aaa8; --pink:#fa024d; --on-pink:#000; --line:rgba(255,255,255,.16); --max:750px; }
+    :root { --bg:#080707; --ink:#f7f1ec; --muted:#b5aaa8; --pink:#fa024d; --line:rgba(255,255,255,.16); --max:750px; }
     * { box-sizing:border-box; }
     html { scroll-behavior:smooth; }
     body { min-height:100vh; margin:0; background:radial-gradient(ellipse at 50% -20%,#3c051d 0,var(--bg) 48%); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.5; -webkit-font-smoothing:antialiased; }
-    a { color:var(--pink); }
+    a, button { color:#fff; }
     a:focus-visible, button:focus-visible { outline:2px solid var(--pink); outline-offset:4px; }
     .tagline a { font-weight:650; text-underline-offset:3px; }
     .tagline a:hover { text-decoration-thickness:2px; }
@@ -31,8 +31,8 @@
     .actions { display:grid; width:min(100%,360px); gap:12px; margin-top:30px; }
     .action { display:flex; min-height:55px; align-items:center; justify-content:center; gap:9px; border-radius:999px; font-size:1.05rem; font-weight:700; text-decoration:none; box-shadow:0 10px 20px rgba(0,0,0,.3); transition:transform 160ms ease,box-shadow 160ms ease; }
     .action:hover { transform:translateY(-2px); box-shadow:0 13px 26px color-mix(in srgb, var(--pink) 30%, transparent); }
-    .action-listen { background:var(--pink); color:var(--on-pink); }
-    .action-about { border:1px solid var(--pink); background:transparent; color:var(--pink); }
+    .action-listen { background:var(--pink); }
+    .action-about { border:1px solid var(--pink); background:transparent; }
     button.action { width:100%; border:0; cursor:pointer; font-family:inherit; }
     section { padding:68px 0; border-top:1px solid var(--line); }
     h2 { margin:0 0 18px; font-size:clamp(2rem,5vw,2.8rem); line-height:1; letter-spacing:-.06em; }
@@ -52,10 +52,10 @@
     .modal { position:fixed; z-index:10; inset:0; display:grid; place-items:center; padding:24px; background:rgba(0,0,0,.68); backdrop-filter:blur(8px); }
     .modal-card { position:relative; width:min(100%,500px); padding:40px; border:1px solid rgba(255,255,255,.16); border-radius:24px; background:#161314; box-shadow:0 25px 70px rgba(0,0,0,.55); }
     .modal-card h2 { margin-bottom:26px; font-size:2rem; }
-    .modal-close { position:absolute; top:19px; right:19px; display:grid; width:38px; height:38px; place-items:center; border:0; border-radius:50%; background:var(--bg); color:var(--pink); font-size:1.7rem; cursor:pointer; }
+    .modal-close { position:absolute; top:19px; right:19px; display:grid; width:38px; height:38px; place-items:center; border:0; border-radius:50%; background:var(--bg); font-size:1.7rem; cursor:pointer; }
     .modal-links { display:grid; gap:9px; }
-    .modal-links a { display:flex; min-height:55px; align-items:center; gap:15px; padding:0 17px; border-radius:10px; background:var(--bg); color:var(--pink); font-weight:650; text-decoration:none; }
-    .modal-close:hover, .modal-links a:hover { background:var(--pink); color:var(--on-pink); }
+    .modal-links a { display:flex; min-height:55px; align-items:center; gap:15px; padding:0 17px; border-radius:10px; background:var(--bg); font-weight:650; text-decoration:none; }
+    .modal-close:hover, .modal-links a:hover { background:var(--pink); }
     .platform-icon { width:23px; height:23px; flex:0 0 23px; fill:none; stroke:currentColor; stroke-linecap:round; stroke-linejoin:round; stroke-width:2.4; }
     @media (max-width:560px) { main,footer { width:min(calc(100% - 28px),var(--max)); } .hero { padding-top:32px; } .modal-card { padding:32px 20px 20px; } }
   </style>
