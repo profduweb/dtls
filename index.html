@@ -50,14 +50,14 @@
     .social-dot { width:8px; height:8px; border-radius:50%; background:var(--pink); }
     .modal[hidden] { display:none; }
     .modal { position:fixed; z-index:10; inset:0; display:grid; place-items:center; padding:24px; background:rgba(0,0,0,.68); backdrop-filter:blur(8px); }
-    .modal-card { position:relative; width:min(100%,500px); padding:40px; border:1px solid rgba(255,255,255,.16); border-radius:24px; background:#161314; box-shadow:0 25px 70px rgba(0,0,0,.55); }
+    .modal-card { max-height:100%; overflow-y:auto; position:relative; width:min(100%,500px); padding:40px; border:1px solid rgba(255,255,255,.16); border-radius:24px; background:#161314; box-shadow:0 25px 70px rgba(0,0,0,.55); }
     .modal-card h2 { margin-bottom:26px; font-size:2rem; }
     .modal-close { position:absolute; top:19px; right:19px; display:grid; width:38px; height:38px; place-items:center; border:0; border-radius:50%; background:var(--bg); font-size:1.7rem; cursor:pointer; }
     .modal-links { display:grid; gap:9px; }
     .modal-links a { display:flex; min-height:55px; align-items:center; gap:15px; padding:0 17px; border-radius:10px; background:var(--bg); font-weight:650; text-decoration:none; }
     .modal-close:hover, .modal-links a:hover { background:var(--pink); }
     .platform-icon { width:23px; height:23px; flex:0 0 23px; fill:none; stroke:currentColor; stroke-linecap:round; stroke-linejoin:round; stroke-width:2.4; }
-    @media (max-width:560px) { main,footer { width:min(calc(100% - 28px),var(--max)); } .hero { padding-top:32px; } .modal-card { padding:32px 20px 20px; } }
+    @media (max-width:560px) { main,footer { width:min(calc(100% - 28px),var(--max)); } .hero { padding-top:32px; } .modal-card { padding:32px 20px 20px; } .modal { padding:14px; } }
   </style>
 </head>
 <body>
@@ -75,6 +75,7 @@
       <button class="modal-close" id="close-modal" type="button" aria-label="Fermer la fenêtre">×</button>
       <h2 id="modal-title">Écouter sur...</h2>
       <div class="modal-links">
+        <a href="/episodes/"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z" fill="currentColor" stroke="none"/></svg>Écouter sur ce site</a>
         <a href="https://podcasts.apple.com/ca/podcast/dans-tous-les-sens/id968363398?l=fr-CA"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 18v3M9 21h6M12 3a3 3 0 0 0-3 3v4a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M6 7a6 6 0 0 0 0 6M18 7a6 6 0 0 1 0 6M3 5a9 9 0 0 0 0 10M21 5a9 9 0 0 1 0 10"/></svg>Apple Podcasts</a>
         <a href="https://open.spotify.com/show/2Tvx0ndlFiURbfByKJkaxn"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg>Spotify</a>
         <a href="https://pocketcasts.com/podcast/dans-tous-les-sens/96dae6a0-9a02-0132-f23f-5f4c86fd3263"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Pocket Casts</a>

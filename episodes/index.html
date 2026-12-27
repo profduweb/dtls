@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Écoutez Dans tous les sens, le podcast de Mat sur la tech, la culture, Internet et l’insolite. Retrouvez les épisodes et leurs notes.">
+    <title>Épisodes – Dans tous les sens</title>
+    <link rel="canonical" href="https://dtls.profduweb.com/episodes/">
+    <link rel="icon" type="image/png" href="../favicon-32x32.png">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="alternate" type="application/rss+xml" title="Dans tous les sens" href="https://anchor.fm/s/305b7180/podcast/rss">
+    <meta name="theme-color" content="#080707">
+    <meta property="og:title" content="Épisodes — Dans tous les sens">
+    <meta property="og:url" content="https://dtls.profduweb.com/episodes/">
+    <meta property="og:image" content="https://dtls.profduweb.com/assets/cover.png?v=69caf9a0">
+    <link rel="stylesheet" href="episodes.css?v=1">
+    <script src="episodes.js?v=1" defer></script>
+</head>
+<body>
+    <header class="masthead page-width">
+        <a class="brand" href="../" aria-label="Dans tous les sens – accueil"><span aria-hidden="true">←</span> Dans tous les sens</a>
+        <a class="rss-link" href="https://anchor.fm/s/305b7180/podcast/rss">Flux RSS</a>
+    </header>
+
+    <main class="page-width">
+        <h1>Écouter les épisodes</h1>
+
+        <section class="featured" aria-labelledby="featured-title" hidden>
+            <img id="featured-cover" class="cover" src="../assets/cover.png?v=69caf9a0" width="220" height="220" alt="">
+            <div class="featured-content">
+                <p class="featured-label">Dernier épisode</p>
+                <h2 id="featured-title"></h2>
+                <p id="featured-meta" class="episode-meta"></p>
+                <button id="featured-play" class="play-button primary" type="button">
+                    <span class="play-icon" aria-hidden="true"></span>
+                    <span class="play-label">Écouter l’épisode</span>
+                </button>
+            </div>
+        </section>
+
+        <div id="feed-state">
+            <p id="feed-status" role="status">Chargement des épisodes…</p>
+            <div id="feed-recovery" hidden>
+                <button id="retry" class="play-button" type="button">Réessayer</button>
+                <a href="https://podcasts.apple.com/ca/podcast/dans-tous-les-sens/id968363398?l=fr-CA">Ouvrir dans Apple Podcasts</a>
+            </div>
+        </div>
+        <noscript>
+            <p>Activez JavaScript pour utiliser le lecteur ou <a href="https://podcasts.apple.com/ca/podcast/dans-tous-les-sens/id968363398?l=fr-CA">écoutez les épisodes dans Apple Podcasts</a>.</p>
+        </noscript>
+
+        <section id="catalog" aria-labelledby="catalog-title" hidden>
+            <div class="catalog-heading">
+                <h2 id="catalog-title">Tous les épisodes</h2>
+                <label class="search">
+                    <span>Rechercher par titre</span>
+                    <input id="search" type="search" placeholder="Ex. Apple, science…" autocomplete="off">
+                </label>
+            </div>
+            <p id="results" class="episode-meta" role="status"></p>
+            <ul id="episode-list" class="episode-list" role="list"></ul>
+        </section>
+    </main>
+
+    <aside id="player" class="player" aria-label="Lecteur du podcast" hidden>
+        <div class="player-inner">
+            <div class="player-episode">
+                <img id="player-cover" class="player-cover" src="../assets/cover.png?v=69caf9a0" width="80" height="80" alt="">
+                <div class="player-info">
+                    <p id="player-status" class="player-status"></p>
+                    <p id="now-playing" class="now-playing" role="status"></p>
+                </div>
+            </div>
+            <audio id="audio" controls preload="none" aria-label="Lecture de l’épisode"></audio>
+            <button id="close-player" class="close-player" type="button" aria-label="Fermer le lecteur">×</button>
+            <p id="playback-error" class="playback-error" role="status" hidden>
+                La lecture a échoué. <a id="audio-link">Ouvrir le fichier audio</a>
+            </p>
+        </div>
+    </aside>
+
+    <template id="episode-template">
+        <li class="episode">
+            <div class="episode-heading">
+                <div>
+                    <p class="episode-meta"></p>
+                    <h3></h3>
+                </div>
+                <button class="play-button" type="button">
+                    <span class="play-icon" aria-hidden="true"></span>
+                    <span class="play-label">Écouter</span>
+                </button>
+            </div>
+            <details class="episode-notes">
+                <summary>Notes de l’épisode</summary>
+                <div class="notes-content"></div>
+            </details>
+        </li>
+    </template>
+</body>
+</html>
