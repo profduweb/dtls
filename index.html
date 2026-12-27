@@ -48,13 +48,7 @@
     }
     .listen svg { width:1em; height:1.15em; fill:currentColor; }
     .listen:hover { background:#d60040; }
-    .socials {
-      display:flex; align-items:center; flex-wrap:wrap; gap:0 2.8cqw;
-      margin-top:1.75cqw; font-size:max(.9rem,1.38cqw); font-weight:550;
-    }
-    .socials a { display:flex; align-items:center; gap:.55em; min-height:44px; text-decoration:none; }
-    .socials svg { width:1.4em; height:1.4em; fill:currentColor; }
-    .socials a:hover, .tagline a:hover { color:var(--pink); }
+    .tagline a:hover { color:var(--pink); }
     .art {
       position:absolute; z-index:-1; right:-1.6cqw; top:50%;
       width:57cqw; aspect-ratio:1; transform:translateY(-45%);
@@ -81,7 +75,6 @@
     }
     @media (max-width:960px) {
       .hero { padding-left:5cqw; }
-      .socials { gap:0 2cqw; }
       .tagline { width:39cqw; }
       .wave { top:21%; width:110%; }
     }
@@ -95,8 +88,6 @@
       .wave { width:172%; top:27%; }
       .tagline { width:100%; margin:45cqw 0 5.5cqw; font-size:max(1rem,5.1cqw); line-height:1.32; }
       .listen { width:102%; margin-left:-1%; font-size:max(1.15rem,6cqw); min-height:15cqw; }
-      .socials { width:100%; justify-content:space-between; margin-top:3.8cqw; font-size:max(.77rem,3.7cqw); }
-      .socials a { gap:.45em; }
     }
     @media (min-width:641px) and (max-width:760px), (min-width:641px) and (max-aspect-ratio:4/5) {
       main { mask-image:linear-gradient(to left, transparent, black 5%); }
@@ -159,20 +150,6 @@
         <svg viewBox="0 0 20 23" aria-hidden="true"><path d="M1 2Q1 0 3 1L19 10.5Q20.5 11.5 19 12.5L3 22Q1 23 1 21Z"/></svg>
         Écouter le podcast
       </button>
-      <nav class="socials" aria-label="Réseaux sociaux de profduweb">
-        <a href="https://instagram.com/profduweb">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="1.2" y="1.2" width="21.6" height="21.6" rx="6"/><circle cx="12" cy="12" r="5"/></g><circle cx="18.4" cy="5.6" r="1.45"/></svg>
-          Instagram
-        </a>
-        <a href="https://bsky.app/profile/profduweb.com">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg>
-          Bluesky
-        </a>
-        <a href="https://www.youtube.com/@appetco/posts">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 3.5C1 3.5 0 3.9 0 12S1 20.5 12 20.5 24 20.1 24 12 23 3.5 12 3.5ZM9.6 8.3v7.4l6.4-3.7Z"/></svg>
-          YouTube
-        </a>
-      </nav>
     </header>
   </main>
   <dialog id="listen-modal" aria-labelledby="modal-title">
