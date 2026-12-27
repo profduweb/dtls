@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dans tous les sens — Le podcast de Mat</title>
   <meta name="description" content="Dans tous les sens, le podcast de Mat alias profduweb.">
-  <meta name="theme-color" content="#f4ede5">
+  <meta name="theme-color" content="#000000">
   <meta property="og:title" content="Dans tous les sens">
   <meta property="og:description" content="Un podcast pour partager, comprendre et apprendre.">
   <meta property="og:type" content="website">
@@ -15,65 +15,170 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <style>
-    :root { --bg:#080707; --ink:#f7f1ec; --muted:#b5aaa8; --pink:#fa024d; --line:rgba(255,255,255,.16); --max:750px; }
+    :root { color-scheme:dark; --pink:#fa004a; --ivory:#fffbf6; }
     * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { min-height:100vh; margin:0; background:radial-gradient(ellipse at 50% -20%,#3c051d 0,var(--bg) 48%); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.5; -webkit-font-smoothing:antialiased; }
-    a, button { color:#fff; }
-    a:focus-visible, button:focus-visible { outline:2px solid var(--pink); outline-offset:4px; }
-    .tagline a { font-weight:650; text-underline-offset:3px; }
-    .tagline a:hover { text-decoration-thickness:2px; }
-    main, footer { width:min(calc(100% - 40px),var(--max)); margin:0 auto; }
-    .hero { display:flex; flex-direction:column; align-items:center; justify-content:center; padding:42px 0 22px; text-align:center; }
-    .cover { display:block; width:min(58vw,270px); aspect-ratio:1; border-radius:26%; object-fit:cover; box-shadow:0 18px 36px color-mix(in srgb, var(--pink) 27%, transparent); }
-    .hero h1 { margin:0; }
-    .tagline { max-width:520px; margin:18px 0 0; color:var(--muted); font-size:clamp(1.05rem,2.5vw,1.22rem); }
-    .actions { display:grid; width:min(100%,360px); gap:12px; margin-top:30px; }
-    .action { display:flex; min-height:55px; align-items:center; justify-content:center; gap:9px; border-radius:999px; font-size:1.05rem; font-weight:700; text-decoration:none; box-shadow:0 10px 20px rgba(0,0,0,.3); transition:transform 160ms ease,box-shadow 160ms ease; }
-    .action:hover { transform:translateY(-2px); box-shadow:0 13px 26px color-mix(in srgb, var(--pink) 30%, transparent); }
-    .action-listen { background:var(--pink); }
-    .action-about { border:1px solid var(--pink); background:transparent; }
-    button.action { width:100%; border:0; cursor:pointer; font-family:inherit; }
-    section { padding:68px 0; border-top:1px solid var(--line); }
-    h2 { margin:0 0 18px; font-size:clamp(2rem,5vw,2.8rem); line-height:1; letter-spacing:-.06em; }
-    .about { max-width:720px; margin:0; color:var(--muted); font-size:1.05rem; }
-    .about strong { color:var(--ink); }
-    .topics { display:flex; flex-wrap:wrap; gap:8px; margin-top:28px; }
-    .topic { padding:7px 12px; border:1px solid var(--line); border-radius:999px; color:var(--muted); font-size:.93rem; }
-    .listen-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:8px; }
-    .listen-link { padding:15px; border:1px solid var(--line); border-radius:12px; background:rgba(255,255,255,.04); font-weight:650; text-align:center; text-decoration:none; transition:transform 160ms ease,border-color 160ms ease,background 160ms ease; }
-    .listen-link:hover { transform:translateY(-2px); border-color:var(--pink); background:color-mix(in srgb, var(--pink) 10%, transparent); }
-    footer { padding:0 0 32px; color:var(--muted); font-size:.9rem; text-align:center; }
-    .socials { display:flex; flex-wrap:wrap; justify-content:center; gap:18px; }
-    .socials a { display:inline-flex; align-items:center; gap:7px; text-decoration:none; }
-    .socials a:hover { text-decoration:underline; text-underline-offset:3px; }
-    .social-dot { width:8px; height:8px; border-radius:50%; background:var(--pink); }
-    .modal[hidden] { display:none; }
-    .modal { position:fixed; z-index:10; inset:0; display:grid; place-items:center; padding:24px; background:rgba(0,0,0,.68); backdrop-filter:blur(8px); }
-    .modal-card { max-height:100%; overflow-y:auto; position:relative; width:min(100%,500px); padding:40px; border:1px solid rgba(255,255,255,.16); border-radius:24px; background:#161314; box-shadow:0 25px 70px rgba(0,0,0,.55); }
-    .modal-card h2 { margin-bottom:26px; font-size:2rem; }
-    .modal-close { position:absolute; top:19px; right:19px; display:grid; width:38px; height:38px; place-items:center; border:0; border-radius:50%; background:var(--bg); font-size:1.7rem; cursor:pointer; }
+    body {
+      margin:0; color:var(--ivory); background:#000;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      -webkit-font-smoothing:antialiased;
+    }
+    a, button { color:inherit; }
+    button { cursor:pointer; border:0; font-family:inherit; }
+    :focus-visible { outline:3px solid var(--ivory); outline-offset:4px; }
+    main {
+      width:min(100%, 2100px); margin:auto; min-height:100vh; min-height:100svh;
+      display:grid; align-items:center; overflow:hidden; container-type:inline-size;
+    }
+    .hero {
+      position:relative; isolation:isolate; padding:4cqw 0 4cqw 8cqw;
+      display:flex; flex-direction:column; align-items:flex-start;
+    }
+    h1 { width:29cqw; aspect-ratio:1; overflow:hidden; margin:0 0 0 -1cqw; mix-blend-mode:screen; }
+    .cover { display:block; width:130%; margin:-15%; }
+    .tagline {
+      margin:2.1cqw 0 2.35cqw; width:37cqw; text-wrap:balance;
+      font-size:max(1.05rem,1.78cqw); line-height:1.4; letter-spacing:-.01em;
+    }
+    .tagline a { font-weight:700; text-underline-offset:.18em; white-space:nowrap; }
+    .listen {
+      display:flex; align-items:center; justify-content:center; gap:.65em;
+      width:max(30cqw,17rem); min-height:max(3.5rem,5.55cqw); padding:.6em;
+      font-size:max(1.2rem,2cqw); font-weight:700; letter-spacing:-.02em;
+      background:var(--pink); color:white; border-radius:999px;
+    }
+    .listen svg { width:1em; height:1.15em; fill:currentColor; }
+    .listen:hover { background:#d60040; }
+    .socials {
+      display:flex; align-items:center; flex-wrap:wrap; gap:0 2.8cqw;
+      margin-top:1.75cqw; font-size:max(.9rem,1.38cqw); font-weight:550;
+    }
+    .socials a { display:flex; align-items:center; gap:.55em; min-height:44px; text-decoration:none; }
+    .socials svg { width:1.4em; height:1.4em; fill:currentColor; }
+    .socials a:hover, .tagline a:hover { color:var(--pink); }
+    .art {
+      position:absolute; z-index:-1; right:-1.6cqw; top:50%;
+      width:57cqw; aspect-ratio:1; transform:translateY(-45%);
+      color:var(--pink); pointer-events:none;
+    }
+    .art > * { position:absolute; display:block; }
+    .mic, .engraving { inset:0; width:100%; height:100%; }
+    .engraving { fill:var(--ivory); opacity:.68; }
+    .arrow-up { width:51%; top:max(-7%, 45% - 48svh); right:9%; fill:currentColor; }
+    .arrow-left { width:103%; bottom:6%; right:-1%; fill:currentColor; }
+    .wave { width:114%; top:27%; right:0; opacity:.64; }
+    @media (min-aspect-ratio:17/10) {
+      .hero { padding-block:2cqw; }
+      h1 { width:26cqw; }
+      .art { width:53cqw; transform:translateY(-46%); }
+      .wave { width:122%; top:26%; }
+      .arrow-up { top:-4%; }
+    }
+    @media (min-aspect-ratio:19/10) {
+      main { max-width:max(1100px,185svh); }
+    }
+    @media (min-aspect-ratio:19/10), (min-width:2101px) {
+      main { mask-image:linear-gradient(to left, transparent, black 4%); }
+    }
+    @media (max-width:960px) {
+      .hero { padding-left:5cqw; }
+      .socials { gap:0 2cqw; }
+      .tagline { width:39cqw; }
+      .wave { top:21%; width:110%; }
+    }
+    @media (max-width:760px), (max-aspect-ratio:4/5) {
+      main { max-width:640px; align-items:center; }
+      .hero { padding:6cqw 6cqw clamp(5cqw, 50svh - 74cqw, 23cqw); }
+      h1 { width:41cqw; margin-left:-1.5cqw; }
+      .art { top:30cqw; right:-2cqw; width:58cqw; transform:none; }
+      .arrow-up { width:64%; top:-30%; right:10%; }
+      .arrow-left { width:122%; bottom:5%; }
+      .wave { width:172%; top:27%; }
+      .tagline { width:100%; margin:45cqw 0 5.5cqw; font-size:max(1rem,5.1cqw); line-height:1.32; }
+      .listen { width:102%; margin-left:-1%; font-size:max(1.15rem,6cqw); min-height:15cqw; }
+      .socials { width:100%; justify-content:space-between; margin-top:3.8cqw; font-size:max(.77rem,3.7cqw); }
+      .socials a { gap:.45em; }
+    }
+    @media (min-width:641px) and (max-width:760px), (min-width:641px) and (max-aspect-ratio:4/5) {
+      main { mask-image:linear-gradient(to left, transparent, black 5%); }
+    }
+
+    dialog {
+      width:min(calc(100% - 28px),500px); padding:0; color:var(--ivory);
+      border:1px solid #ffffff29; border-radius:24px; background:#161314;
+    }
+    dialog::backdrop { background:#000b; backdrop-filter:blur(8px); }
+    body:has(dialog[open]) { overflow:hidden; }
+    .modal-card { padding:clamp(20px,6vw,40px); }
+    h2 { margin:0 42px 26px 0; font-size:clamp(1.5rem,6vw,2rem); letter-spacing:-.05em; }
+    .modal-close { position:absolute; top:16px; right:16px; width:40px; height:40px; border-radius:50%; background:#080707; font-size:1.7rem; }
     .modal-links { display:grid; gap:9px; }
-    .modal-links a { display:flex; min-height:55px; align-items:center; gap:15px; padding:0 17px; border-radius:10px; background:var(--bg); font-weight:650; text-decoration:none; }
-    .modal-close:hover, .modal-links a:hover { background:var(--pink); }
+    .modal-links a { display:flex; min-height:55px; align-items:center; gap:15px; padding:8px 17px; border-radius:10px; background:#080707; font-weight:650; text-decoration:none; }
+    .modal-close:hover, .modal-links a:hover { background:#c9003c; }
     .platform-icon { width:23px; height:23px; flex:0 0 23px; fill:none; stroke:currentColor; stroke-linecap:round; stroke-linejoin:round; stroke-width:2.4; }
-    @media (max-width:560px) { main,footer { width:min(calc(100% - 28px),var(--max)); } .hero { padding-top:32px; } .modal-card { padding:32px 20px 20px; } .modal { padding:14px; } }
   </style>
 </head>
 <body>
   <main>
     <header class="hero">
-      <h1><img class="cover" src="assets/cover.png?v=69caf9a0" alt="Dans tous les sens"></h1>
-      <p class="tagline">Un podcast sur la tech, la culture, Internet, l'insolite et toutes les idées qui méritent qu'on s'y attarde. Animé par <a href="https://profduweb.com">Mat</a>.</p>
-      <div class="actions">
-        <button class="action action-listen" id="open-modal" type="button"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 18v3M9 21h6M12 3a3 3 0 0 0-3 3v4a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M6 7a6 6 0 0 0 0 6M18 7a6 6 0 0 1 0 6M3 5a9 9 0 0 0 0 10M21 5a9 9 0 0 1 0 10"/></svg>Écouter le podcast</button>
+      <h1><img class="cover" src="assets/cover.png?v=69caf9a0" alt="Dans tous les sens" fetchpriority="high"></h1>
+      <div class="art" aria-hidden="true">
+        <svg class="wave" viewBox="0 0 900 250">
+          <defs>
+            <linearGradient id="fade" x2="0" y2="1">
+              <stop stop-color="currentColor" stop-opacity=".12"/>
+              <stop offset=".5" stop-color="currentColor"/>
+              <stop offset="1" stop-color="currentColor" stop-opacity=".12"/>
+            </linearGradient>
+            <pattern id="bars" width="8" height="250" patternUnits="userSpaceOnUse">
+              <rect width="2.2" height="250" fill="url(#fade)"/>
+            </pattern>
+            <path id="signal" d="M0 125 L47 117 55 111 62 116 70 96 77 108 88 69 97 79 110 27 119 61 126 45 143 92 153 84 167 113 182 104 195 50 204 89 214 80 226 102 252 65 268 86 287 9 307 60 330 44 351 87 367 64 395 91 427 20 468 73 489 22 510 63 528 5 549 44 568 19 587 88 617 33 636 104 663 65 694 95 701 84 714 38 723 62 731 23 740 78 751 68 767 103 782 96 797 75 806 87 818 38 826 67 843 29 852 52 866 46 876 81 887 66 900 83 V126 H0Z"/>
+          </defs>
+          <g fill="url(#bars)">
+            <use href="#signal"/>
+            <use href="#signal" transform="translate(0 250) scale(1 -1)"/>
+          </g>
+        </svg>
+        <svg class="arrow-up" viewBox="0 0 300 250">
+          <path d="M300 0 248 201 203 145 52 250 0 242 15 194 148 86 96 43Z"/>
+        </svg>
+        <svg class="arrow-left" viewBox="0 0 560 220">
+          <path d="M0 158 138 43 118 99 560 0V71L133 169 162 220Z"/>
+        </svg>
+        <img class="mic" src="assets/sm7b.webp" width="1254" height="1254" alt="" fetchpriority="high">
+        <svg class="engraving" viewBox="0 0 550 550">
+          <g transform="translate(342 376) rotate(41)">
+            <!-- Fleur de lys et feuille d’érable sur le fût du micro -->
+            <path transform="translate(-18 0)" d="M-1.4 3C-1.5-3-6-5-3.7-10L0-16 3.7-10C6-5 1.5-3 1.4 3ZM-4 3C-5-2-12-4-10 3-17 0-14-9-8-7-4-6-3-1-2.5 3ZM4 3C5-2 12-4 10 3 17 0 14-9 8-7 4-6 3-1 2.5 3ZM-6 4H6V6.5H-6ZM-2 7.5H2Q4 11 8 10Q6 14 2 11L0 16-2 11Q-6 14-8 10Q-4 11-2 7.5Z"/>
+            <path transform="translate(18 0)" d="M0-15 3-9 6-11 4-1 9-6 10-3 15-4 13 1 15 2 7 8 8 11 1 10 1 16H-1V10L-8 11-7 8-15 2-13 1-15-4-10-3-9-6-4-1-6-11-3-9Z"/>
+          </g>
+        </svg>
       </div>
+      <p class="tagline">Un podcast sur la tech, la culture, Internet, l’insolite et toutes les idées qui méritent qu’on s’y attarde. Animé par&nbsp;<a href="https://profduweb.com">Mat</a>.</p>
+      <button class="listen" id="open-modal" type="button" aria-haspopup="dialog" aria-controls="listen-modal">
+        <svg viewBox="0 0 20 23" aria-hidden="true"><path d="M1 2Q1 0 3 1L19 10.5Q20.5 11.5 19 12.5L3 22Q1 23 1 21Z"/></svg>
+        Écouter le podcast
+      </button>
+      <nav class="socials" aria-label="Réseaux sociaux de profduweb">
+        <a href="https://instagram.com/profduweb">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="1.2" y="1.2" width="21.6" height="21.6" rx="6"/><circle cx="12" cy="12" r="5"/></g><circle cx="18.4" cy="5.6" r="1.45"/></svg>
+          Instagram
+        </a>
+        <a href="https://bsky.app/profile/profduweb.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg>
+          Bluesky
+        </a>
+        <a href="https://www.youtube.com/@appetco/posts">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 3.5C1 3.5 0 3.9 0 12S1 20.5 12 20.5 24 20.1 24 12 23 3.5 12 3.5ZM9.6 8.3v7.4l6.4-3.7Z"/></svg>
+          YouTube
+        </a>
+      </nav>
     </header>
   </main>
-  <div class="modal" id="listen-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+  <dialog id="listen-modal" aria-labelledby="modal-title">
     <div class="modal-card">
       <button class="modal-close" id="close-modal" type="button" aria-label="Fermer la fenêtre">×</button>
-      <h2 id="modal-title">Écouter sur...</h2>
+      <h2 id="modal-title">Écouter sur…</h2>
       <div class="modal-links">
         <a href="/episodes/"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z" fill="currentColor" stroke="none"/></svg>Écouter sur ce site</a>
         <a href="https://podcasts.apple.com/ca/podcast/dans-tous-les-sens/id968363398?l=fr-CA"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 18v3M9 21h6M12 3a3 3 0 0 0-3 3v4a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M6 7a6 6 0 0 0 0 6M18 7a6 6 0 0 1 0 6M3 5a9 9 0 0 0 0 10M21 5a9 9 0 0 1 0 10"/></svg>Apple Podcasts</a>
@@ -83,23 +188,14 @@
         <a href="https://anchor.fm/s/305b7180/podcast/rss"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>Flux RSS</a>
       </div>
     </div>
-  </div>
-  <footer>
-    <div class="socials" aria-label="Réseaux sociaux de profduweb">
-      <a href="https://instagram.com/profduweb"><span class="social-dot"></span>Instagram</a>
-      <a href="https://bsky.app/profile/profduweb.com"><span class="social-dot"></span>Bluesky</a>
-      <a href="https://www.youtube.com/@appetco/posts"><span class="social-dot"></span>YouTube</a>
-    </div>
-  </footer>
+  </dialog>
   <script>
-    const openModal = document.getElementById('open-modal');
     const modal = document.getElementById('listen-modal');
-    const closeModal = document.getElementById('close-modal');
-    const close = () => { modal.hidden = true; openModal.focus(); };
-    openModal.addEventListener('click', () => { modal.hidden = false; closeModal.focus(); });
-    closeModal.addEventListener('click', close);
-    modal.addEventListener('click', (event) => { if (event.target === modal) close(); });
-    document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && !modal.hidden) close(); });
+    document.getElementById('open-modal').addEventListener('click', () => modal.showModal());
+    document.getElementById('close-modal').addEventListener('click', () => modal.close());
+    modal.addEventListener('click', event => {
+      if (event.target === modal) modal.close();
+    });
   </script>
 </body>
 </html>
