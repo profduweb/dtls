@@ -105,6 +105,12 @@
     .modal-links { display:grid; gap:9px; }
     .modal-links a { display:flex; min-height:55px; align-items:center; gap:15px; padding:8px 17px; border-radius:10px; background:#080707; font-weight:650; text-decoration:none; }
     .modal-close:hover, .modal-links a:hover { background:#c9003c; }
+    .format { margin-left:auto; padding:3px 8px; border:1px solid #ffffff40; border-radius:20px; font-size:.75rem; font-weight:500; white-space:nowrap; }
+    @media (max-width:420px) {
+      .modal-links a { display:grid; grid-template-columns:23px 1fr; gap:2px 12px; padding:8px 12px; }
+      .modal-links .platform-icon { grid-row:1 / 3; }
+      .format { grid-column:2; margin:0; padding:0; border:0; opacity:.9; }
+    }
     .platform-icon { width:23px; height:23px; flex:0 0 23px; fill:none; stroke:currentColor; stroke-linecap:round; stroke-linejoin:round; stroke-width:2.4; }
   </style>
 </head>
@@ -155,14 +161,15 @@
   <dialog id="listen-modal" aria-labelledby="modal-title">
     <div class="modal-card">
       <button class="modal-close" id="close-modal" type="button" aria-label="Fermer la fenêtre">×</button>
-      <h2 id="modal-title">Écouter sur…</h2>
+      <h2 id="modal-title">Écouter ou regarder</h2>
       <div class="modal-links">
-        <a href="/episodes/"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z" fill="currentColor" stroke="none"/></svg>Écouter sur ce site</a>
-        <a href="https://podcasts.apple.com/ca/podcast/dans-tous-les-sens/id968363398?l=fr-CA"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 18v3M9 21h6M12 3a3 3 0 0 0-3 3v4a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M6 7a6 6 0 0 0 0 6M18 7a6 6 0 0 1 0 6M3 5a9 9 0 0 0 0 10M21 5a9 9 0 0 1 0 10"/></svg>Apple Podcasts</a>
-        <a href="https://open.spotify.com/show/2Tvx0ndlFiURbfByKJkaxn"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg>Spotify</a>
-        <a href="https://pocketcasts.com/podcast/dans-tous-les-sens/96dae6a0-9a02-0132-f23f-5f4c86fd3263"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Pocket Casts</a>
-        <a href="https://overcast.fm/itunes968363398/dans-tous-les-sens"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M7 7a7 7 0 0 0 0 10M17 7a7 7 0 0 1 0 10M4 4a11 11 0 0 0 0 16M20 4a11 11 0 0 1 0 16"/></svg>Overcast</a>
-        <a href="https://anchor.fm/s/305b7180/podcast/rss"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>Flux RSS</a>
+        <a href="/episodes/"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z" fill="currentColor" stroke="none"/></svg>Écouter sur ce site <span class="format">Audio</span></a>
+        <a href="https://podcasts.apple.com/ca/podcast/dans-tous-les-sens/id968363398?l=fr-CA"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 18v3M9 21h6M12 3a3 3 0 0 0-3 3v4a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M6 7a6 6 0 0 0 0 6M18 7a6 6 0 0 1 0 6M3 5a9 9 0 0 0 0 10M21 5a9 9 0 0 1 0 10"/></svg>Apple Podcasts <span class="format">Audio</span></a>
+        <a href="https://open.spotify.com/show/2Tvx0ndlFiURbfByKJkaxn"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg>Spotify <span class="format">Audio et vidéo</span></a>
+        <a href="https://www.youtube.com/@dtls-podcast"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 8.5 16 12l-6 3.5Z" fill="currentColor" stroke="none"/></svg>YouTube <span class="format">Vidéo</span></a>
+        <a href="https://pocketcasts.com/podcast/dans-tous-les-sens/96dae6a0-9a02-0132-f23f-5f4c86fd3263"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Pocket Casts <span class="format">Audio</span></a>
+        <a href="https://overcast.fm/itunes968363398/dans-tous-les-sens"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M7 7a7 7 0 0 0 0 10M17 7a7 7 0 0 1 0 10M4 4a11 11 0 0 0 0 16M20 4a11 11 0 0 1 0 16"/></svg>Overcast <span class="format">Audio</span></a>
+        <a href="https://anchor.fm/s/305b7180/podcast/rss"><svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>Flux RSS <span class="format">Audio</span></a>
       </div>
     </div>
   </dialog>
